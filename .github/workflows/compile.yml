@@ -36,7 +36,7 @@ jobs:
 
     - name: Clone latest FFmpeg
       run: |
-        git clone https://github.com/FFmpeg/FFmpeg.git ffmpeg
+        git clone -b n7.1.1 https://github.com/FFmpeg/FFmpeg.git ffmpeg
         echo "FFMPEG_SOURCE_DIR=$GITHUB_WORKSPACE/ffmpeg" >> $GITHUB_ENV
 
     - name: Create build directory
